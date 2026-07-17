@@ -41,11 +41,10 @@ public class Stock {
 
     @Override
     public String toString() {
-        return String.format(
-                "%-8s %-15s %.2f",
-                stockId,
-                stockName,
-                currentPrice
-        );
+        return "Stock ID : " + stockId + "\n"
+                + "Stock Name : " + stockName + "\n"
+                + "Current Price : " + currentPrice;
+
+
     }
 }

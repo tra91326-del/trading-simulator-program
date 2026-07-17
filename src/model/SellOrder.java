@@ -11,7 +11,7 @@ public class SellOrder extends Order {
 
     @Override
     public void execute() {
-        System.out.println("Sell Order Executed Successfully.");
+        System.out.println("Sell Order Completed Successfully.");
     }
 
     @Override

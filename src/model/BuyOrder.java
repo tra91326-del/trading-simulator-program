@@ -9,7 +9,7 @@ public class BuyOrder extends Order {
 
     @Override
     public void execute() {
-        System.out.println("Buy Order Executed Successfully.");
+        System.out.println("Buy Order Completed Successfully.");
     }
 
     @Override
